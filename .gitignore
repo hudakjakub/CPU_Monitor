@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docview
+
+# JetBrains Rider
+.idea/
+
+# NuGet packages (restore on build)
+packages/*/
+!packages/repositories.config
+
+# Claude Code internal
+.claude/
+
+# Internal planning docs
+docs/
